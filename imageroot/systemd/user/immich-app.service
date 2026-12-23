@@ -21,6 +21,7 @@ ExecStart=/usr/bin/podman run --conmon-pidfile %t/immich-app.pid \
     --cidfile %t/immich-app.ctr-id --cgroups=no-conmon \
     --pod-id-file %t/immich.pod-id --replace -d --name  immich-app \
     --volume immich-data:/data:z \
+    --volume immich-cache:/cache:z \
     --volume /etc/localtime:/etc/localtime:ro \
 #    --env UPLOAD_LOCATION=./library \
 #    --env DB_DATA_LOCATION=./postgres \
