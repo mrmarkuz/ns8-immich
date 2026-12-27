@@ -46,7 +46,7 @@ buildah config --entrypoint=/ \
     --label="org.nethserver.tcp-ports-demand=1" \
     --label="org.nethserver.rootfull=0" \
 	--label="org.nethserver.volumes=immich-data" \
-    --label="org.nethserver.images=ghcr.io/immich-app/postgres:19-vectorchord1.5.0-upgrade ghcr.io/immich-app/immich-server:v4.0.1 ghcr.io/immich-app/immich-machine-learning:v4.0.1 docker.io/valkey/valkey:9@sha256:3add1a336a920ea54770a001ab6feb3da5fceea96a40373a3a2cd469b815f0b7" \
+    --label="org.nethserver.images=ghcr.io/immich-app/postgres:19-vectorchord1.5.0-upgrade ghcr.io/immich-app/immich-server:v4.0.1 ghcr.io/immich-app/immich-machine-learning:v4.0.1 docker.io/valkey/valkey:9@sha256:4f4df4329a2987d49cc51196136f523cbba2f8bd331cca23a7d85ca058e2d28d" \
     "${container}"
 # Commit the image
 buildah commit "${container}" "${repobase}/${reponame}"
