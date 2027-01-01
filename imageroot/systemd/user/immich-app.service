@@ -20,6 +20,7 @@ ExecStartPre=-runagent discover-smarthost
 ExecStart=/usr/bin/podman run --conmon-pidfile %t/immich-app.pid \
     --cidfile %t/immich-app.ctr-id --cgroups=no-conmon \
     --pod-id-file %t/immich.pod-id --replace -d --name  immich-app \
+    --log-driver journald --log-opt tag=immich \
     --volume immich-data:/data:z \
     --volume immich-cache:/cache:z \
     --volume /etc/localtime:/etc/localtime:ro \
